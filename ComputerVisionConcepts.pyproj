@@ -1,0 +1,110 @@
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>5bc53023-52cb-442f-9c1d-d29e6c533d2d</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <StartupFile>ComputerVisionConcepts.py</StartupFile>
+    <SearchPath>
+    </SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <OutputPath>.</OutputPath>
+    <Name>ComputerVisionConcepts</Name>
+    <RootNamespace>ComputerVisionConcepts</RootNamespace>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="ComputerVisionConcepts.py" />
+    <Compile Include="Convolution_Filters\Strided_Convolution_Analysis.py" />
+    <Compile Include="Convolution_Filters\Image_Super_Resolution.py" />
+    <Compile Include="Convolution_Filters\Spatial_Filtering_Stride1.py" />
+    <Compile Include="Deep_CNN_Image_Classification\Baseline_CNN_CIFAR10\Baseline_CNN_CIFAR10.py" />
+    <Compile Include="Deep_CNN_Image_Classification\Enhanced_CNN_Architecture\Enhanced_CNN_Architecture.py" />
+    <Compile Include="Feature_Detection\canny_compute\canny_compute.py" />
+    <Compile Include="Feature_Detection\canny_compute_opencv\canny_compute_opencv.py" />
+    <Compile Include="Feature_Detection\harris_compute\harris_compute.py" />
+    <Compile Include="Feature_Detection\harris_compute_opencv\harris_compute_opencv.py" />
+    <Compile Include="Visual_Feature_and_Scene_Analysis\LoG_Blob_Detection\LoG_Blob_Detection.py" />
+    <Compile Include="Visual_Feature_and_Scene_Analysis\DoG_Blob_Detection\DoG_Blob_Detection.py" />
+    <Compile Include="Visual_Feature_and_Scene_Analysis\Panorama_1\Panorama_1.py" />
+    <Compile Include="Visual_Feature_and_Scene_Analysis\Panorama_2\Panorama_2.py" />
+    <Compile Include="Visual_Feature_and_Scene_Analysis\SIFT_SURF_Feature_Detection\SIFT_SURF_Feature_Detection.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Convolution_Filters\" />
+    <Folder Include="Convolution_Filters\Strided_Convolution_Analysis_output\" />
+    <Folder Include="Convolution_Filters\Image_Super_Resolution_output\" />
+    <Folder Include="Convolution_Filters\Spatial_Filtering_Stride1_output\" />
+    <Folder Include="Deep_CNN_Image_Classification\Baseline_CNN_CIFAR10\" />
+    <Folder Include="Deep_CNN_Image_Classification\Enhanced_CNN_Architecture\" />
+    <Folder Include="Feature_Detection\" />
+    <Folder Include="Feature_Detection\canny_compute\" />
+    <Folder Include="Feature_Detection\canny_compute_opencv\" />
+    <Folder Include="Feature_Detection\harris_compute\" />
+    <Folder Include="Feature_Detection\harris_compute_opencv\" />
+    <Folder Include="Deep_CNN_Image_Classification\" />
+    <Folder Include="Visual_Feature_and_Scene_Analysis\" />
+    <Folder Include="Visual_Feature_and_Scene_Analysis\LoG_Blob_Detection\" />
+    <Folder Include="Visual_Feature_and_Scene_Analysis\DoG_Blob_Detection\" />
+    <Folder Include="Visual_Feature_and_Scene_Analysis\Panorama_1\" />
+    <Folder Include="Visual_Feature_and_Scene_Analysis\Panorama_2\" />
+    <Folder Include="Visual_Feature_and_Scene_Analysis\scene\" />
+    <Folder Include="Visual_Feature_and_Scene_Analysis\SIFT_SURF_Feature_Detection\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Convolution_Filters\Strided_Convolution_Analysis_output\p1_avg_3x3_s3.png" />
+    <Content Include="Convolution_Filters\Strided_Convolution_Analysis_output\p1_avg_5x5_s3.png" />
+    <Content Include="Convolution_Filters\Strided_Convolution_Analysis_output\p1_high_3x3_s3.png" />
+    <Content Include="Convolution_Filters\Strided_Convolution_Analysis_output\p1_sharp_3x3_a05_s3.png" />
+    <Content Include="Convolution_Filters\Strided_Convolution_Analysis_output\p1_sobel_3x3_gx_s3.png" />
+    <Content Include="Convolution_Filters\Strided_Convolution_Analysis_output\p1_sobel_3x3_gy_s3.png" />
+    <Content Include="Convolution_Filters\Strided_Convolution_Analysis_output\p1_sobel_3x3_mag_s3.png" />
+    <Content Include="Convolution_Filters\Strided_Convolution_Analysis_output\p1_sobel_5x5_gx_s3.png" />
+    <Content Include="Convolution_Filters\Strided_Convolution_Analysis_output\p1_sobel_5x5_gy_s3.png" />
+    <Content Include="Convolution_Filters\Strided_Convolution_Analysis_output\p1_sobel_5x5_mag_s3.png" />
+    <Content Include="Convolution_Filters\Image_Super_Resolution_output\super_resolution_Gaussian_filter_512x512.png" />
+    <Content Include="Convolution_Filters\Spatial_Filtering_Stride1_output\p1_avg_3x3.png" />
+    <Content Include="Convolution_Filters\Spatial_Filtering_Stride1_output\p1_avg_5x5.png" />
+    <Content Include="Convolution_Filters\Spatial_Filtering_Stride1_output\p1_high_3x3.png" />
+    <Content Include="Convolution_Filters\Spatial_Filtering_Stride1_output\p1_sharp_3x3_a05.png" />
+    <Content Include="Convolution_Filters\Spatial_Filtering_Stride1_output\p1_sobel_3x3_gx.png" />
+    <Content Include="Convolution_Filters\Spatial_Filtering_Stride1_output\p1_sobel_3x3_gy.png" />
+    <Content Include="Convolution_Filters\Spatial_Filtering_Stride1_output\p1_sobel_3x3_mag.png" />
+    <Content Include="Convolution_Filters\Spatial_Filtering_Stride1_output\p1_sobel_5x5_gx.png" />
+    <Content Include="Convolution_Filters\Spatial_Filtering_Stride1_output\p1_sobel_5x5_gy.png" />
+    <Content Include="Convolution_Filters\Spatial_Filtering_Stride1_output\p1_sobel_5x5_mag.png" />
+    <Content Include="Deep_CNN_Image_Classification\Baseline_CNN_CIFAR10\average_loss_vs_epoch.png" />
+    <Content Include="Deep_CNN_Image_Classification\Enhanced_CNN_Architecture\p2_average_loss_vs_epoch.png" />
+    <Content Include="Feature_Detection\canny_compute\building.jpg" />
+    <Content Include="Feature_Detection\canny_compute\test.jpg" />
+    <Content Include="Feature_Detection\canny_compute_opencv\building.jpg" />
+    <Content Include="Feature_Detection\canny_compute_opencv\test.jpg" />
+    <Content Include="Feature_Detection\harris_compute\building.jpg" />
+    <Content Include="Feature_Detection\harris_compute\chessboard.jpg" />
+    <Content Include="Feature_Detection\harris_compute_opencv\building.jpg" />
+    <Content Include="Feature_Detection\harris_compute_opencv\chessboard.jpg" />
+    <Content Include="Visual_Feature_and_Scene_Analysis\LoG_Blob_Detection\sunflower_small.jpg" />
+    <Content Include="Visual_Feature_and_Scene_Analysis\DoG_Blob_Detection\sunflower_small.jpg" />
+    <Content Include="Visual_Feature_and_Scene_Analysis\scene\street_01.jpg" />
+    <Content Include="Visual_Feature_and_Scene_Analysis\scene\street_02.jpg" />
+    <Content Include="Visual_Feature_and_Scene_Analysis\scene\street_03.jpg" />
+    <Content Include="Visual_Feature_and_Scene_Analysis\SIFT_SURF_Feature_Detection\sunflower_small.jpg" />
+    <Content Include="Visual_Feature_and_Scene_Analysis\SIFT_SURF_Feature_Detection\sunflower_SURF.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
+  <!-- Uncomment the CoreCompile target to enable the Build command in
+       Visual Studio and specify your pre- and post-build commands in
+       the BeforeBuild and AfterBuild targets below. -->
+  <!--<Target Name="CoreCompile" />-->
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+</Project>

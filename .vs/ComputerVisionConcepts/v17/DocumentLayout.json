@@ -1,0 +1,189 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC53023-52CB-442F-9C1D-D29E6C533D2D}|ComputerVisionConcepts.pyproj|C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\Deep_CNN_Image_Classification\\Baseline_CNN_CIFAR10\\Baseline_CNN_CIFAR10.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5BC53023-52CB-442F-9C1D-D29E6C533D2D}|ComputerVisionConcepts.pyproj|solutionrelative:Deep_CNN_Image_Classification\\Baseline_CNN_CIFAR10\\Baseline_CNN_CIFAR10.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC53023-52CB-442F-9C1D-D29E6C533D2D}|ComputerVisionConcepts.pyproj|C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\Visual_Feature_and_Scene_Analysis\\LoG_Blob_Detection\\LoG_Blob_Detection.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5BC53023-52CB-442F-9C1D-D29E6C533D2D}|ComputerVisionConcepts.pyproj|solutionrelative:Visual_Feature_and_Scene_Analysis\\LoG_Blob_Detection\\LoG_Blob_Detection.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC53023-52CB-442F-9C1D-D29E6C533D2D}|ComputerVisionConcepts.pyproj|C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\Visual_Feature_and_Scene_Analysis\\Panorama_2\\Panorama_2.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5BC53023-52CB-442F-9C1D-D29E6C533D2D}|ComputerVisionConcepts.pyproj|solutionrelative:Visual_Feature_and_Scene_Analysis\\Panorama_2\\Panorama_2.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC53023-52CB-442F-9C1D-D29E6C533D2D}|ComputerVisionConcepts.pyproj|C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\Visual_Feature_and_Scene_Analysis\\DoG_Blob_Detection\\DoG_Blob_Detection.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5BC53023-52CB-442F-9C1D-D29E6C533D2D}|ComputerVisionConcepts.pyproj|solutionrelative:Visual_Feature_and_Scene_Analysis\\DoG_Blob_Detection\\DoG_Blob_Detection.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC53023-52CB-442F-9C1D-D29E6C533D2D}|ComputerVisionConcepts.pyproj|C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\Deep_CNN_Image_Classification\\Enhanced_CNN_Architecture\\Enhanced_CNN_Architecture.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5BC53023-52CB-442F-9C1D-D29E6C533D2D}|ComputerVisionConcepts.pyproj|solutionrelative:Deep_CNN_Image_Classification\\Enhanced_CNN_Architecture\\Enhanced_CNN_Architecture.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC53023-52CB-442F-9C1D-D29E6C533D2D}|ComputerVisionConcepts.pyproj|C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\ComputerVisionConcepts.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5BC53023-52CB-442F-9C1D-D29E6C533D2D}|ComputerVisionConcepts.pyproj|solutionrelative:ComputerVisionConcepts.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC53023-52CB-442F-9C1D-D29E6C533D2D}|ComputerVisionConcepts.pyproj|C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\Feature_Detection\\canny_compute\\canny_compute.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5BC53023-52CB-442F-9C1D-D29E6C533D2D}|ComputerVisionConcepts.pyproj|solutionrelative:Feature_Detection\\canny_compute\\canny_compute.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC53023-52CB-442F-9C1D-D29E6C533D2D}|ComputerVisionConcepts.pyproj|C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\Convolution_Filters\\Strided_Convolution_Analysis.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5BC53023-52CB-442F-9C1D-D29E6C533D2D}|ComputerVisionConcepts.pyproj|solutionrelative:Convolution_Filters\\Strided_Convolution_Analysis.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC53023-52CB-442F-9C1D-D29E6C533D2D}|ComputerVisionConcepts.pyproj|C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\Convolution_Filters\\Spatial_Filtering_Stride1.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5BC53023-52CB-442F-9C1D-D29E6C533D2D}|ComputerVisionConcepts.pyproj|solutionrelative:Convolution_Filters\\Spatial_Filtering_Stride1.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BC53023-52CB-442F-9C1D-D29E6C533D2D}|ComputerVisionConcepts.pyproj|C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\Convolution_Filters\\Image_Super_Resolution.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5BC53023-52CB-442F-9C1D-D29E6C533D2D}|ComputerVisionConcepts.pyproj|solutionrelative:Convolution_Filters\\Image_Super_Resolution.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoG_Blob_Detection.py",
+              "DocumentMoniker": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\Visual_Feature_and_Scene_Analysis\\LoG_Blob_Detection\\LoG_Blob_Detection.py",
+              "RelativeDocumentMoniker": "Visual_Feature_and_Scene_Analysis\\LoG_Blob_Detection\\LoG_Blob_Detection.py",
+              "ToolTip": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\Visual_Feature_and_Scene_Analysis\\LoG_Blob_Detection\\LoG_Blob_Detection.py",
+              "RelativeToolTip": "Visual_Feature_and_Scene_Analysis\\LoG_Blob_Detection\\LoG_Blob_Detection.py",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAACEAAACCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-05-03T23:49:08.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Baseline_CNN_CIFAR10.py",
+              "DocumentMoniker": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\Deep_CNN_Image_Classification\\Baseline_CNN_CIFAR10\\Baseline_CNN_CIFAR10.py",
+              "RelativeDocumentMoniker": "Deep_CNN_Image_Classification\\Baseline_CNN_CIFAR10\\Baseline_CNN_CIFAR10.py",
+              "ToolTip": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\Deep_CNN_Image_Classification\\Baseline_CNN_CIFAR10\\Baseline_CNN_CIFAR10.py",
+              "RelativeToolTip": "Deep_CNN_Image_Classification\\Baseline_CNN_CIFAR10\\Baseline_CNN_CIFAR10.py",
+              "ViewState": "AgIAADUAAAAAAAAAAAAmwDsAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-05-03T23:45:47.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DoG_Blob_Detection.py",
+              "DocumentMoniker": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\Visual_Feature_and_Scene_Analysis\\DoG_Blob_Detection\\DoG_Blob_Detection.py",
+              "RelativeDocumentMoniker": "Visual_Feature_and_Scene_Analysis\\DoG_Blob_Detection\\DoG_Blob_Detection.py",
+              "ToolTip": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\Visual_Feature_and_Scene_Analysis\\DoG_Blob_Detection\\DoG_Blob_Detection.py",
+              "RelativeToolTip": "Visual_Feature_and_Scene_Analysis\\DoG_Blob_Detection\\DoG_Blob_Detection.py",
+              "ViewState": "AgIAACAAAAAAAAAAAAAmwCcAAACFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-05-03T23:42:35.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Panorama_2.py",
+              "DocumentMoniker": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\Visual_Feature_and_Scene_Analysis\\Panorama_2\\Panorama_2.py",
+              "RelativeDocumentMoniker": "Visual_Feature_and_Scene_Analysis\\Panorama_2\\Panorama_2.py",
+              "ToolTip": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\Visual_Feature_and_Scene_Analysis\\Panorama_2\\Panorama_2.py",
+              "RelativeToolTip": "Visual_Feature_and_Scene_Analysis\\Panorama_2\\Panorama_2.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-05-03T23:39:56.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Enhanced_CNN_Architecture.py",
+              "DocumentMoniker": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\Deep_CNN_Image_Classification\\Enhanced_CNN_Architecture\\Enhanced_CNN_Architecture.py",
+              "RelativeDocumentMoniker": "Deep_CNN_Image_Classification\\Enhanced_CNN_Architecture\\Enhanced_CNN_Architecture.py",
+              "ToolTip": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\Deep_CNN_Image_Classification\\Enhanced_CNN_Architecture\\Enhanced_CNN_Architecture.py",
+              "RelativeToolTip": "Deep_CNN_Image_Classification\\Enhanced_CNN_Architecture\\Enhanced_CNN_Architecture.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-05-03T23:47:58.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ComputerVisionConcepts.py",
+              "DocumentMoniker": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\ComputerVisionConcepts.py",
+              "RelativeDocumentMoniker": "ComputerVisionConcepts.py",
+              "ToolTip": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\ComputerVisionConcepts.py",
+              "RelativeToolTip": "ComputerVisionConcepts.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-05-03T23:09:45.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "canny_compute.py",
+              "DocumentMoniker": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\Feature_Detection\\canny_compute\\canny_compute.py",
+              "RelativeDocumentMoniker": "Feature_Detection\\canny_compute\\canny_compute.py",
+              "ToolTip": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\Feature_Detection\\canny_compute\\canny_compute.py",
+              "RelativeToolTip": "Feature_Detection\\canny_compute\\canny_compute.py",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAmwIUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-05-03T23:24:21.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Image_Super_Resolution.py",
+              "DocumentMoniker": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\Convolution_Filters\\Image_Super_Resolution.py",
+              "RelativeDocumentMoniker": "Convolution_Filters\\Image_Super_Resolution.py",
+              "ToolTip": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\Convolution_Filters\\Image_Super_Resolution.py",
+              "RelativeToolTip": "Convolution_Filters\\Image_Super_Resolution.py",
+              "ViewState": "AgIAADIAAAAAAAAAAAAmwDkAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-05-03T23:20:01.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Strided_Convolution_Analysis.py",
+              "DocumentMoniker": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\Convolution_Filters\\Strided_Convolution_Analysis.py",
+              "RelativeDocumentMoniker": "Convolution_Filters\\Strided_Convolution_Analysis.py",
+              "ToolTip": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\Convolution_Filters\\Strided_Convolution_Analysis.py",
+              "RelativeToolTip": "Convolution_Filters\\Strided_Convolution_Analysis.py",
+              "ViewState": "AgIAAH0AAAAAAAAAAAAmwIMAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-05-03T23:18:59.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Spatial_Filtering_Stride1.py",
+              "DocumentMoniker": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\Convolution_Filters\\Spatial_Filtering_Stride1.py",
+              "RelativeDocumentMoniker": "Convolution_Filters\\Spatial_Filtering_Stride1.py",
+              "ToolTip": "C:\\Users\\Shariar Islam Saimon\\Desktop\\PHD in University of Bridgeport\\1st Semester\\CPEG-585-Computer Vision\\ComputerVisionConcepts\\Convolution_Filters\\Spatial_Filtering_Stride1.py",
+              "RelativeToolTip": "Convolution_Filters\\Spatial_Filtering_Stride1.py",
+              "ViewState": "AgIAAHkAAAAAAAAAAAAmwH8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002457|",
+              "WhenOpened": "2026-05-03T23:15:39.399Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
